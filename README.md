@@ -2,6 +2,8 @@
 
 A responsive real estate website layout built with CSS Grid and Sass.
 
+**Live:** https://asyr01.github.io/nexter/
+
 ![Screenshot](docs/screenshot.jpg)
 
 ## Highlights
