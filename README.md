@@ -2,6 +2,8 @@
 
 A responsive real estate website layout built with CSS Grid and Sass.
 
+![Screenshot](docs/screenshot.jpg)
+
 ## Highlights
 
 - Page layout built entirely with CSS Grid (named lines, `minmax`, `auto-fit`, overlapping grid items)
